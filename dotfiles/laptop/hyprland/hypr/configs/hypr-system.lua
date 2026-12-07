@@ -53,7 +53,7 @@ hl.config({
 
 hl.device({
 	name = 'logi-m240-mouse',
-	sensitivity = -0.4,
+	sensitivity = -0.7,
 })
 
 hl.device({

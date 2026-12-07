@@ -46,5 +46,5 @@ hl.window_rule({
 -----------------
 hl.layer_rule({ match = { namespace = 'rofi' }, blur = true, ignore_alpha = 0.3 })
 hl.layer_rule({ match = { namespace = 'swaync-notification-window' }, blur = true, ignore_alpha = 0.3 })
-hl.layer_rule({ match = { namespace = 'swaync-control-center' }, blur = true, ignore_alpha = 0.3 })
+hl.layer_rule({ match = { namespace = 'swaync-control-center' }, blur = true, xray = true, ignore_alpha = 0.3 })
 hl.layer_rule({ match = { namespace = 'logout_dialog' }, blur = true })

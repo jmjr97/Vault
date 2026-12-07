@@ -12,6 +12,11 @@ hl.workspace_rule({
 	layout = 'scrolling',
 	gaps_out = 100,
 	on_created_empty = 'ghostty',
+	-- hl.on('workspace.created', function(ws)
+	-- 	if ws.is_empty then
+	-- 		hl.dispatch(hl.dsp.exec_cmd('ghostty'))
+	-- 	end
+	-- end),
 })
 
 hl.config({
@@ -39,6 +44,7 @@ hl.config({
 		},
 		blur = {
 			enabled = true,
+			popups = true,
 			xray = false,
 			size = 3,
 			passes = 3,

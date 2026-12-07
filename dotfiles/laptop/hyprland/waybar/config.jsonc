@@ -65,8 +65,7 @@
 		"orientation": "horizontal",
 		"modules":[
 			"idle_inhibitor",
-			"custom/notify",
-			"custom/power"
+			"custom/notify"
 		]
 	},
 
@@ -237,10 +236,5 @@
 		// "format": "󰎟",
 		"tooltip": false,
 		"on-click": "swaync-client -t -sw"
-	},
-	"custom/power": {
-		"format": "⏻",
-		"on-click": "wlogout -b 5",
-		"tooltip": false
 	}
 }

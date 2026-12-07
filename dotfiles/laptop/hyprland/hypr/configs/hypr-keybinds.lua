@@ -40,6 +40,7 @@ hl.bind(mod .. ' + N', hl.dsp.exec_cmd('$HOME/Vault/scripts/launchers/main-launc
 hl.bind('print', hl.dsp.exec_cmd('hyprshot -m region --raw | satty --filename -'))
 hl.bind(mod .. ' + print', hl.dsp.exec_cmd('hyprshot -m output -m active'))
 hl.bind(mod .. ' + P', hl.dsp.exec_cmd('cliphist list | rofi -dmenu -p "Cliphist" | cliphist decode | wl-copy'))
+hl.bind(mod .. ' + O', hl.dsp.exec_cmd('swaync-client -t -sw'))
 
 -- window control --
 --------------------
