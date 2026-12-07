@@ -125,30 +125,30 @@ hl.bind('XF86Explorer', hl.dsp.exec_cmd('flatpak run com.spotify.Client'))
 -- submaps --
 -------------
 -- resize floating window --
-hl.bind(mod .. ' + R', function()
-	if hl.get_active_window().floating == true then
-		hl.dispatch(hl.dsp.submap('move-resize'))
-	end
-end)
-
-hl.define_submap('move-resize', function()
-	hl.on('keybinds.submap', function()
-		if hl.get_current_submap() == 'move-resize' then
-			hl.dispatch(hl.dsp.exec_cmd('notify-send -t 1000 -h int:transient:1 "Window Submap Activated"'))
-		end
-	end)
-	-- move
-	hl.bind('H', hl.dsp.window.move({ x = -30, y = 0, relative = true }))
-	hl.bind('L', hl.dsp.window.move({ x = 30, y = 0, relative = true }))
-	hl.bind('K', hl.dsp.window.move({ x = 0, y = -30, relative = true }))
-	hl.bind('J', hl.dsp.window.move({ x = 0, y = 30, relative = true }))
-
-	-- reszie
-	hl.bind(ctrl .. ' + H', hl.dsp.window.resize({ x = -30, y = 0, relative = true }, { repeating = true }))
-	hl.bind(ctrl .. ' + L', hl.dsp.window.resize({ x = 30, y = 0, relative = true }, { repeating = true }))
-	hl.bind(ctrl .. ' + K', hl.dsp.window.resize({ x = 0, y = -30, relative = true }, { repeating = true }))
-	hl.bind(ctrl .. ' + J', hl.dsp.window.resize({ x = 0, y = 30, relative = true }, { repeating = true }))
-	hl.bind('C', hl.dsp.window.center())
-
-	hl.bind('escape', hl.dsp.submap('reset'))
-end)
+-- hl.bind(mod .. ' + R', function()
+-- 	if hl.get_active_window().floating == true then
+-- 		hl.dispatch(hl.dsp.submap('move-resize'))
+-- 	end
+-- end)
+--
+-- hl.define_submap('move-resize', function()
+-- 	hl.on('keybinds.submap', function()
+-- 		if hl.get_current_submap() == 'move-resize' then
+-- 			hl.dispatch(hl.dsp.exec_cmd('notify-send -t 1000 -h int:transient:1 "Window Submap Activated"'))
+-- 		end
+-- 	end)
+-- 	-- move
+-- 	hl.bind('H', hl.dsp.window.move({ x = -30, y = 0, relative = true }))
+-- 	hl.bind('L', hl.dsp.window.move({ x = 30, y = 0, relative = true }))
+-- 	hl.bind('K', hl.dsp.window.move({ x = 0, y = -30, relative = true }))
+-- 	hl.bind('J', hl.dsp.window.move({ x = 0, y = 30, relative = true }))
+--
+-- 	-- reszie
+-- 	hl.bind(ctrl .. ' + H', hl.dsp.window.resize({ x = -30, y = 0, relative = true }, { repeating = true }))
+-- 	hl.bind(ctrl .. ' + L', hl.dsp.window.resize({ x = 30, y = 0, relative = true }, { repeating = true }))
+-- 	hl.bind(ctrl .. ' + K', hl.dsp.window.resize({ x = 0, y = -30, relative = true }, { repeating = true }))
+-- 	hl.bind(ctrl .. ' + J', hl.dsp.window.resize({ x = 0, y = 30, relative = true }, { repeating = true }))
+-- 	hl.bind('C', hl.dsp.window.center())
+--
+-- 	hl.bind('escape', hl.dsp.submap('reset'))
+-- end)
