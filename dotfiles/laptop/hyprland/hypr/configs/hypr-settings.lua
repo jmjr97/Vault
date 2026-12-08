@@ -11,13 +11,13 @@ hl.workspace_rule({
 	workspace = 'special:scratchpad',
 	layout = 'scrolling',
 	gaps_out = 100,
-	on_created_empty = 'ghostty',
-	-- hl.on('workspace.created', function(ws)
-	-- 	if ws.is_empty then
-	-- 		hl.dispatch(hl.dsp.exec_cmd('ghostty'))
-	-- 	end
-	-- end),
 })
+
+hl.on('workspace.created', function(ws)
+	if ws.is_empty and ws.name == 'special:scratchpad' then
+		hl.dispatch(hl.dsp.exec_cmd('ghostty'))
+	end
+end)
 
 hl.config({
 	general = {

@@ -57,6 +57,12 @@ hl.device({
 })
 
 hl.device({
+	name = 'synaptics-tm3471-010',
+	sensitivity = 0,
+	tap_to_click = true,
+})
+
+hl.device({
 	name = 'synps/2-synaptics-touchpad',
 	sensitivity = 0,
 	tap_to_click = true,
