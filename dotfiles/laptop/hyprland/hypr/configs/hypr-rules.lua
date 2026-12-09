@@ -42,6 +42,15 @@ hl.window_rule({
 	size = larger_size,
 })
 
+-- conky --
+-----------
+hl.window_rule({
+	match = { initial_class = 'conky', float = true },
+})
+-- windowrule = nofocus,class:^(conky)$
+-- windowrule = pin,class:^(conky)$
+-- windowrule = layer below,class:^(conky)$
+
 -- layer rules --
 -----------------
 hl.layer_rule({ match = { namespace = 'rofi' }, blur = true, ignore_alpha = 0.3 })
